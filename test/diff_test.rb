@@ -26,6 +26,17 @@ class DiffTest < Minitest::Test
     assert_includes diff.summary, "`ZZ1` A: Zaventem → Brussels"
   end
 
+  def test_a_city_or_time_zone_gained_or_lost_reads_as_none
+    bare = healthy("ZZ1" => airport("A", city: "", timezone: ""))
+    full = healthy("ZZ1" => airport("A", city: "Brussels", timezone: "Europe/Brussels"))
+    diff = Diff.new(bare, full)
+    reverse = Diff.new(full, bare)
+
+    assert_includes diff.summary, "`ZZ1` A: none → Brussels"
+    assert_includes diff.summary, "`ZZ1` A: none → Europe/Brussels"
+    assert_includes reverse.summary, "`ZZ1` A: Brussels → none"
+  end
+
   def anchor(iata)
     airport(iata, path: Diff::ANCHOR_REGIONS.fetch(iata, "DE-HH"), timezone: Diff::ANCHOR_ZONES.fetch(iata, "Europe/Berlin"))
   end

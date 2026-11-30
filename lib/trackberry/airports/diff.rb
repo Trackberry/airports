@@ -157,10 +157,10 @@ module Trackberry
           section("Removed", removed.map { |iata| "`#{iata}` #{@before[iata][:name]}" }, limit: nil),
           section("Added", added.map { |iata| "`#{iata}` #{@after[iata][:name]}" }),
           section("Renamed", renamed.map { |iata, was, now| "`#{iata}` #{was} → #{now}" }),
-          section("City", recitied.map { |iata, name, was, now| "`#{iata}` #{name}: #{was.empty? ? 'none' : was} → #{now.empty? ? 'none' : now}" }),
+          section("City", recitied.map { |change| text_change_line(*change) }),
           section("Coordinates", repositioned.map { |iata, name, kind| "`#{iata}` #{name}: #{POSITION_WORDS.fetch(kind)}" }),
           section("Subdivision", resubdivided.map { |iata, name, was, now| "`#{iata}` #{name}: #{path_words(was)} → #{path_words(now)}" }),
-          section("Time zone", rezoned.map { |iata, name, was, now| "`#{iata}` #{name}: #{was.empty? ? 'none' : was} → #{now.empty? ? 'none' : now}" })
+          section("Time zone", rezoned.map { |change| text_change_line(*change) })
         ].compact.join("\n\n")
       end
 
@@ -190,6 +190,10 @@ module Trackberry
         end
       end
 
+      def text_change_line(iata, name, was, now)
+        "`#{iata}` #{name}: #{was.empty? ? 'none' : was} → #{now.empty? ? 'none' : now}"
+      end
+
       def common
         @common ||= (@before.keys & @after.keys).sort
       end
@@ -216,14 +220,7 @@ module Trackberry
       # Losing subdivisions in bulk means the ISO 3166-2 list or the map failed
       # to load, not that airports moved country.
       def region_failure
-        was = placed_count(@before)
-        return nil if was.zero?
-
-        now = placed_count(@after)
-        shrinkage = (was - now).to_f / was
-        return nil if shrinkage <= MAXIMUM_SHRINKAGE
-
-        "Airports with a subdivision fell from #{was} to #{now}, past the #{(MAXIMUM_SHRINKAGE * 100).round}% limit."
+        count_shrinkage_failure("Airports with a subdivision", placed_count(@before), placed_count(@after))
       end
 
       def reassignment_failure
@@ -240,14 +237,16 @@ module Trackberry
       # Losing time zones in bulk means the zone map failed to load or changed
       # shape, not that airports moved.
       def zone_failure
-        was = zoned_count(@before)
+        count_shrinkage_failure("Airports with a time zone", zoned_count(@before), zoned_count(@after))
+      end
+
+      def count_shrinkage_failure(label, was, now)
         return nil if was.zero?
 
-        now = zoned_count(@after)
         shrinkage = (was - now).to_f / was
         return nil if shrinkage <= MAXIMUM_SHRINKAGE
 
-        "Airports with a time zone fell from #{was} to #{now}, past the #{(MAXIMUM_SHRINKAGE * 100).round}% limit."
+        "#{label} fell from #{was} to #{now}, past the #{(MAXIMUM_SHRINKAGE * 100).round}% limit."
       end
 
       # Gaining or losing a zone is not counted, the same as for subdivisions:

@@ -319,12 +319,12 @@ APA,KAPA,Centennial Airport,Denver,Denver,US,39.5701,-104.849,medium_airport,no,
 APB,SLAP,Apolo Airport,Apolo,Apolo,BO,-14.7356,-68.4119,small_airport,no,BO-L,BO-L,BO-L,ourairports,Apolo,America/La_Paz,boundaries
 APC,KAPC,Napa County Airport,Napa,Napa,US,38.2132,-122.281,small_airport,no,US-CA,US-CA,US-CA,ourairports,Napa County,America/Los_Angeles,boundaries
 APD,,Arung Palakka Airport,Bone,Bone,ID,-4.4596,120.3104,small_airport,no,ID-SN,ID-SL,ID-SN ID-SL,ourairports,Bone Arung Palakka,Asia/Makassar,boundaries
-APF,KAPF,Naples Municipal Airport,Naples,Naples,US,26.1526,-81.7753,medium_airport,no,US-FL,US-FL,US-FL,ourairports,Naples Municipal,America/New_York,boundaries
+APF,KAPF,Naples Municipal Airport,Naples,Naples,US,26.1526,-81.7753,medium_airport,yes,US-FL,US-FL,US-FL,ourairports,Naples Municipal,America/New_York,boundaries
 APG,KAPG,Phillips Army Air Field,Aberdeen,Aberdeen,US,39.4662,-76.1688,medium_airport,no,US-MD,US-MD,US-MD,ourairports,Aberdeen Phillips Army Air Field,America/New_York,boundaries
 APH,KAPH,Mary Walker LZ Airport,Bowling Green,Bowling Green,US,38.0686,-77.3193,small_airport,no,US-VA,US-VA,US-VA,ourairports,Bowling Green Mary Walker LZ,America/New_York,boundaries
 API,SKAP,Gomez Nino Apiay Air Base,Apiay,Apiay,CO,4.0761,-73.5627,medium_airport,no,CO-MET,CO-MET,CO-MET,ourairports,Gomez Nino Apiay Air Base,America/Bogota,boundaries
 APJ,ZUPL,Ali Pulan Airport,Burang Town,Burang Town,CN,30.3979,81.1332,medium_airport,no,CN-XZ,CN-XZ,CN-XZ,boundaries,Burang Town Ali Pulan,Asia/Shanghai,boundaries
-APK,NTGD,Apataki Airport,Apataki,Apataki,PF,-15.5736,-146.415,small_airport,yes,,,,,Apataki,Pacific/Tahiti,boundaries
+APK,NTGD,Apataki Airport,Apataki,Apataki,PF,-15.5754,-146.4131,small_airport,yes,,,,,Apataki,Pacific/Tahiti,boundaries
 APL,FQNP,Nampula Airport,Nampula,Nampula,MZ,-15.1056,39.2818,large_airport,yes,MZ-N,MZ-N,MZ-N,ourairports,Nampula,Africa/Maputo,boundaries
 APN,KAPN,Alpena County Regional Airport,Alpena,Alpena,US,45.0781,-83.5603,medium_airport,yes,US-MI,US-MI,US-MI,ourairports,Alpena County Regional,America/Detroit,boundaries
 APO,SKLC,Antonio Roldán Betancur Airport,Carepa,Carepa,CO,7.812,-76.7164,medium_airport,yes,CO-ANT,CO-ANT,CO-ANT,ourairports,Carepa Antonio Roldán Betancur,America/Bogota,boundaries
@@ -439,7 +439,7 @@ AUM,KAUM,Austin Municipal Airport,Austin,Austin,US,43.665,-92.9334,small_airport
 AUN,KAUN,Auburn Municipal Airport,Auburn,Auburn,US,38.9548,-121.082,small_airport,no,US-CA,US-CA,US-CA,ourairports,Auburn Municipal,America/Los_Angeles,boundaries
 AUO,KAUO,Auburn University Regional Airport,Auburn,Auburn,US,32.6151,-85.434,small_airport,no,US-AL,US-AL,US-AL,ourairports,Auburn University Regional,America/Chicago,boundaries
 AUP,AYAG,Agaun Airport,Agaun,Agaun,PG,-9.9277,149.39,small_airport,no,PG-MBA,PG-MBA,PG-MBA,ourairports,Agaun,Pacific/Port_Moresby,boundaries
-AUQ,NTMN,Hiva Oa-Atuona Airport,Hiva-oa,Hiva Oa Island,PF,-9.7688,-139.011,medium_airport,yes,,,,,Hiva-oa Hiva Oa-Atuona,Pacific/Marquesas,boundaries
+AUQ,NTMN,Hiva Oa-Atuona Airport,Hiva-oa,Hiva Oa Island,PF,-9.7659,-139.0097,medium_airport,yes,,,,,Hiva-oa Hiva Oa-Atuona,Pacific/Marquesas,boundaries
 AUR,LFLW,Aurillac airport,Aurillac,Aurillac,FR,44.8914,2.4219,medium_airport,yes,FR-15,FR-ARA,FR-15 FR-ARA,boundaries,Aurillac,Europe/Paris,boundaries
 AUS,KAUS,Austin Bergstrom International Airport,Austin,Austin,US,30.1975,-97.662,large_airport,yes,US-TX,US-TX,US-TX,ourairports,Austin Bergstrom,America/Chicago,boundaries
 AUT,WPAT,Atauro Airport,Vila,Vila,TL,-8.2431,125.6064,small_airport,no,TL-DI,TL-DI,TL-DI,boundaries,Vila Atauro,Asia/Dili,boundaries
@@ -624,7 +624,7 @@ BDW,YBDF,Bedford Downs Airport,,,AU,-17.2867,127.463,small_airport,no,AU-WA,AU-W
 BDX,,Broadus Airport,Broadus,Broadus,US,45.4705,-105.4571,small_airport,no,US-MT,US-MT,US-MT,ourairports,Broadus,America/Denver,boundaries
 BDY,,Bandon State Airport,Bandon,Bandon,US,43.0865,-124.408,small_airport,no,US-OR,US-OR,US-OR,ourairports,Bandon State,America/Los_Angeles,boundaries
 BDZ,AYBG,Baindoung Airport,,,PG,-6.3472,146.9422,small_airport,no,PG-MPL,PG-MPL,PG-MPL,ourairports,Baindoung,Pacific/Port_Moresby,boundaries
-BEB,EGPL,Benbecula Airport,Benbecula,Balivanich,GB,57.4811,-7.3628,medium_airport,yes,GB-ELS,GB-SCT,GB-ELS GB-SCT,boundaries,Benbecula,Europe/London,boundaries
+BEB,EGPL,Benbecula Airport,Benbecula,"Balivanich, Eilean Siar",GB,57.4811,-7.3628,medium_airport,yes,GB-ELS,GB-SCT,GB-ELS GB-SCT,boundaries,Benbecula,Europe/London,boundaries
 BEC,KBEC,Beech Factory Airport,Wichita,Wichita,US,37.6945,-97.215,small_airport,no,US-KS,US-KS,US-KS,ourairports,Wichita Beech Factory,America/Chicago,boundaries
 BED,KBED,Laurence G Hanscom Field,Bedford,Bedford,US,42.47,-71.289,medium_airport,yes,US-MA,US-MA,US-MA,ourairports,Bedford Laurence G Hanscom Field,America/New_York,boundaries
 BEE,,Beagle Bay Airport,Dampier Peninsula,Dampier Peninsula,AU,-17.0165,122.6464,small_airport,no,AU-WA,AU-WA,AU-WA,ourairports,Dampier Peninsula Beagle Bay,Australia/Perth,boundaries
@@ -750,7 +750,7 @@ BIY,FABE,Bisho Airport,Bisho,Bisho,ZA,-32.8971,27.2791,medium_airport,no,ZA-EC,Z
 BIZ,,Bimin Airport,Bimin,Bimin,PG,-5.2894,142.014,small_airport,no,PG-SAN,PG-SAN,PG-SAN,ourairports,Bimin,Pacific/Port_Moresby,boundaries
 BJA,DAAE,Soummam–Abane Ramdane Airport,Bejaja,Béjaïa,DZ,36.7125,5.0699,large_airport,yes,DZ-06,DZ-06,DZ-06,ourairports,Bejaja Soummam–Abane Ramdane,Africa/Algiers,boundaries
 BJB,OIMN,Bojnord Airport,Bojnourd,Bojnord,IR,37.493,57.3082,medium_airport,yes,IR-28,IR-28,IR-28,ourairports,Bojnourd Bojnord,Asia/Tehran,boundaries
-BJC,KBJC,Rocky Mountain Metropolitan Airport,Broomfield-CO,Denver,US,39.9088,-105.117,medium_airport,yes,US-CO,US-CO,US-CO,ourairports,Broomfield-CO Rocky Mountain Metropolitan,America/Denver,boundaries
+BJC,KBJC,Rocky Mountain Metropolitan Airport,Broomfield-CO,Denver,US,39.9088,-105.117,medium_airport,no,US-CO,US-CO,US-CO,ourairports,Broomfield-CO Rocky Mountain Metropolitan,America/Denver,boundaries
 BJE,,Baleela Airport,Baleela Base Camp,Baleela Base Camp,SD,11.1994,28.5231,small_airport,no,SD-KS,SD-KS,SD-KS,boundaries,Baleela Base Camp Baleela,Africa/Khartoum,boundaries
 BJF,ENBS,Båtsfjord Airport,Batsfjord,Båtsfjord,NO,70.6003,29.6926,medium_airport,yes,,,,,Båtsfjord,Europe/Oslo,boundaries
 BJH,VNBG,Bajhang Airport,Bajhang,Bajhang,NP,29.539,81.1854,small_airport,no,NP-P7,NP-P7,NP-P7,ourairports,Bajhang,Asia/Kathmandu,boundaries
@@ -942,7 +942,7 @@ BRN,LSZB,Bern Airport,Bern,Bern,CH,46.9127,7.4988,medium_airport,yes,CH-BE,CH-BE
 BRO,KBRO,Brownsville South Padre Island International Airport,Brownsville,Brownsville,US,25.9072,-97.4252,medium_airport,yes,US-TX,US-TX,US-TX,ourairports,Brownsville South Padre Island,America/Chicago,boundaries
 BRP,AYBR,Biaru Airport,Biaru,Biaru,PG,-7.6693,146.7594,small_airport,no,PG-MPL,PG-MPL,PG-MPL,ourairports,Biaru,Pacific/Port_Moresby,boundaries
 BRQ,LKTB,Brno-Tuřany Airport,Brno,Brno,CZ,49.1513,16.694,medium_airport,yes,,,,,Brno-Tuřany,Europe/Prague,boundaries
-BRR,EGPR,Barra Airport,Barra,Eoligarry,GB,57.0228,-7.4431,medium_airport,yes,GB-ELS,GB-SCT,GB-ELS GB-SCT,boundaries,Barra,Europe/London,boundaries
+BRR,EGPR,Barra Airport,Barra,"Eoligarry, Eilean Siar",GB,57.0228,-7.4431,medium_airport,yes,GB-ELS,GB-SCT,GB-ELS GB-SCT,boundaries,Barra,Europe/London,boundaries
 BRS,EGGD,Bristol Airport,Bristol,Bristol,GB,51.3823,-2.7165,large_airport,yes,GB-NSM,GB-ENG,GB-NSM GB-ENG,boundaries,Bristol,Europe/London,boundaries
 BRT,YBTI,Bathurst Island Airport,Bathurst Island,Wurrumiyanga,AU,-11.765,130.6158,medium_airport,no,AU-NT,AU-NT,AU-NT,ourairports,Bathurst Island,Australia/Darwin,boundaries
 BRU,EBBR,Brussels Airport,Brussels,Zaventem,BE,50.9014,4.4844,large_airport,yes,BE-VBR,BE-VLG,BE-VBR BE-VLG,ourairports,Brussels,Europe/Brussels,boundaries
@@ -1469,7 +1469,7 @@ COO,DBBB,Cotonou Cadjehoun International Airport,Cotonou,Cotonou,BJ,6.3572,2.384
 COP,,Cooperstown-Westville Airport,Cooperstown,Cooperstown,US,42.6296,-74.8904,small_airport,no,US-NY,US-NY,US-NY,ourairports,Cooperstown-Westville,America/New_York,boundaries
 COQ,ZMCD,Choibalsan Airport,Choibalsan,,MN,48.1354,114.6472,medium_airport,yes,MN-061,MN-061,MN-061,ourairports,Choibalsan,Asia/Ulaanbaatar,boundaries
 COR,SACO,Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport,Cordoba,Cordoba,AR,-31.3123,-64.2083,large_airport,yes,AR-X,AR-X,AR-X,ourairports,Cordoba Ingeniero Aeronáutico Ambrosio L.V. Taravella,America/Argentina/Cordoba,boundaries
-COS,KCOS,City of Colorado Springs Municipal Airport,Colorado Springs,Colorado Springs,US,38.8058,-104.701,large_airport,yes,US-CO,US-CO,US-CO,ourairports,City of Colorado Springs Municipal,America/Denver,boundaries
+COS,KCOS,Colorado Springs Airport,Colorado Springs,Colorado Springs,US,38.8058,-104.701,large_airport,yes,US-CO,US-CO,US-CO,ourairports,Colorado Springs,America/Denver,boundaries
 COT,KCOT,Cotulla-La Salle County Airport,Cotulla,Cotulla,US,28.4567,-99.2203,small_airport,no,US-TX,US-TX,US-TX,ourairports,Cotulla-La Salle County,America/Chicago,boundaries
 COU,KCOU,Columbia Regional Airport,Columbia,Columbia,US,38.8181,-92.2196,medium_airport,yes,US-MO,US-MO,US-MO,ourairports,Columbia Regional,America/Chicago,boundaries
 COV,LTDB,Çukurova International Airport,Tarsus,Tarsus,TR,36.8915,35.0712,large_airport,yes,TR-33,TR-33,TR-33,ourairports,Tarsus Çukurova,Europe/Istanbul,boundaries
@@ -1794,7 +1794,7 @@ DIM,DIDK,Dimbokro Airport,Dimbokro,Dimbokro,CI,6.6517,-4.6406,small_airport,no,C
 DIN,VVDB,Dien Bien Phu Airport,Dienbienphu,Dien Bien Phu,VN,21.3975,103.008,medium_airport,yes,VN-71,VN-71,VN-71,boundaries,Dienbienphu Dien Bien Phu,Asia/Bangkok,boundaries
 DIO,,Diomede Heliport,Diomede,Diomede,US,65.7584,-168.9537,heliport,yes,US-AK,US-AK,US-AK,ourairports,Diomede Heliport,America/Nome,boundaries
 DIP,DFED,Diapaga Airport,Diapaga,Diapaga,BF,12.0603,1.7846,small_airport,no,BF-TAP,BF-08,BF-TAP BF-08,ourairports,Diapaga,Africa/Ouagadougou,boundaries
-DIQ,SNDV,Brigadeiro Cabral Airport,Divinopolis,Divinópolis,BR,-20.1807,-44.8709,small_airport,no,BR-MG,BR-MG,BR-MG,ourairports,Divinopolis Brigadeiro Cabral,America/Sao_Paulo,boundaries
+DIQ,SNDV,Brigadeiro Antônio Cabral Airport,Divinopolis,Divinópolis,BR,-20.1806,-44.871,small_airport,no,BR-MG,BR-MG,BR-MG,ourairports,Divinopolis Brigadeiro Antônio Cabral,America/Sao_Paulo,boundaries
 DIR,HADR,Aba Tenna Dejazmach Yilma International Airport,Dire Dawa,Dire Dawa,ET,9.6235,41.855,large_airport,yes,ET-DD,ET-DD,ET-DD,ourairports,Dire Dawa Aba Tenna Dejazmach Yilma,Africa/Addis_Ababa,boundaries
 DIS,FCPD,Ngot Nzoungou Airport,Loubomo,Dolisie,CG,-4.2064,12.6599,medium_airport,no,CG-9,CG-9,CG-9,ourairports,Loubomo Ngot Nzoungou,Africa/Brazzaville,boundaries
 DIU,VADU,Diu Airport,Diu,Diu,IN,20.7142,70.9219,small_airport,yes,IN-DH,IN-DH,IN-DH,ourairports,Diu,Asia/Kolkata,boundaries
@@ -1880,7 +1880,7 @@ DOV,KDOV,Dover Civil Air Terminal/Dover Air Force Base,Dover,Dover,US,39.1295,-7
 DOX,YDRA,Dongara Airport,Port Denison,Port Denison,AU,-29.2981,114.9273,small_airport,no,AU-WA,AU-WA,AU-WA,ourairports,Port Denison Dongara,Australia/Perth,boundaries
 DOY,ZSDY,Dongying Shengli Airport,Dongying,Dongying,CN,37.5014,118.7899,medium_airport,yes,CN-SD,CN-SD,CN-SD,boundaries,Dongying Shengli,Asia/Shanghai,boundaries
 DPA,KDPA,Dupage Airport,West Chicago,Chicago/West Chicago,US,41.9078,-88.2486,medium_airport,no,US-IL,US-IL,US-IL,ourairports,West Chicago Dupage,America/Chicago,boundaries
-DPB,,Pampa Guanaco Airport,Bahia Inutil,Bahia Inutil,CL,-54.05,-68.8092,small_airport,no,CL-MA,CL-MA,CL-MA,ourairports,Bahia Inutil Pampa Guanaco,America/Punta_Arenas,boundaries
+DPB,SCBI,Pampa Guanaco Airport,Bahia Inutil,Bahia Inutil,CL,-54.05,-68.8092,small_airport,no,CL-MA,CL-MA,CL-MA,ourairports,Bahia Inutil Pampa Guanaco,America/Punta_Arenas,boundaries
 DPE,LFAB,Dieppe-Saint-Aubin Airport,Saint-Aubin-sur-Scie,Saint-Aubin-sur-Scie,FR,49.8847,1.081,small_airport,no,FR-76,FR-NOR,FR-76 FR-NOR,boundaries,Saint-Aubin-sur-Scie Dieppe-Saint-Aubin,Europe/Paris,boundaries
 DPG,KDPG,Michael AAF (Dugway Proving Ground) Airport,Dugway Proving Ground,Dugway Proving Ground,US,40.1974,-112.9351,small_airport,no,US-UT,US-UT,US-UT,ourairports,Michael AAF (Dugway Proving Ground),America/Denver,boundaries
 DPL,RPMG,Dipolog Airport,Dipolog,Dipolog,PH,8.602,123.3419,medium_airport,yes,PH-ZAN,PH-09,PH-ZAN PH-09,ourairports,Dipolog,Asia/Manila,boundaries
@@ -1930,7 +1930,7 @@ DTB,WIMN,Silangit Airport,Siborong-Borong,Siborong-Borong,ID,2.2597,98.9919,smal
 DTD,WALJ,Datadawai Airport,Datadawai-Borneo Island,Datadawai-Borneo Island,ID,0.807,114.5291,small_airport,yes,ID-KI,ID-KA,ID-KI ID-KA,ourairports,Datadawai-Borneo Island Datadawai,Asia/Makassar,boundaries
 DTE,RPUD,Daet Airport,Daet,Daet,PH,14.1292,122.98,medium_airport,no,PH-CAN,PH-05,PH-CAN PH-05,ourairports,Daet,Asia/Manila,boundaries
 DTH,,Furnace Creek Airport,Death Valley,Death Valley,US,36.4638,-116.881,small_airport,no,US-CA,US-CA,US-CA,ourairports,Death Valley Furnace Creek,America/Los_Angeles,boundaries
-DTI,SNDT,Diamantina Airport,Diamantina,Diamantina,BR,-18.232,-43.6504,small_airport,no,BR-MG,BR-MG,BR-MG,ourairports,Diamantina,America/Sao_Paulo,boundaries
+DTI,SNDT,Juscelino Kubitschek Airport,Diamantina,Diamantina,BR,-18.232,-43.6504,small_airport,no,BR-MG,BR-MG,BR-MG,ourairports,Diamantina Juscelino Kubitschek,America/Sao_Paulo,boundaries
 DTL,KDTL,Detroit Lakes Airport,Detroit Lakes,Detroit Lakes,US,46.8243,-95.8833,small_airport,no,US-MN,US-MN,US-MN,ourairports,Detroit Lakes,America/Chicago,boundaries
 DTM,EDLW,Dortmund Airport,Dortmund,Dortmund,DE,51.5183,7.6122,large_airport,yes,DE-NW,DE-NW,DE-NW,ourairports,Dortmund,Europe/Berlin,boundaries
 DTN,KDTN,Shreveport Downtown Airport,Shreveport,Shreveport,US,32.5402,-93.745,small_airport,no,US-LA,US-LA,US-LA,ourairports,Shreveport Downtown,America/Chicago,boundaries
@@ -2258,7 +2258,7 @@ FAQ,AYFR,Frieda River Airport,Frieda River,Frieda River,PG,-4.6105,141.9601,smal
 FAR,KFAR,Hector International Airport,Fargo,Fargo,US,46.9207,-96.8158,medium_airport,yes,US-ND,US-ND,US-ND,ourairports,Fargo Hector,America/Chicago,boundaries
 FAT,KFAT,Fresno Yosemite International Airport,Fresno,Fresno,US,36.7758,-119.718,large_airport,yes,US-CA,US-CA,US-CA,ourairports,Fresno Yosemite,America/Los_Angeles,boundaries
 FAU,OOFD,Fahud Airport,Fahud,Fahud,OM,22.3548,56.4841,small_airport,no,OM-ZA,OM-ZA,OM-ZA,ourairports,Fahud,Asia/Muscat,boundaries
-FAV,NTGF,Fakarava Airport,Fakarava,,PF,-16.0541,-145.657,medium_airport,yes,,,,,Fakarava,Pacific/Tahiti,boundaries
+FAV,NTGF,Fakarava Airport,Fakarava,,PF,-16.0547,-145.6579,medium_airport,yes,,,,,Fakarava,Pacific/Tahiti,boundaries
 FAY,KFAY,Fayetteville Regional Airport - Grannis Field,Fayetteville,Fayetteville,US,34.9912,-78.8803,medium_airport,yes,US-NC,US-NC,US-NC,ourairports,Fayetteville Regional - Grannis Field,America/New_York,boundaries
 FAZ,OISF,Fasa Airport,Fasa,Fasa,IR,28.8918,53.7233,medium_airport,no,IR-07,IR-07,IR-07,ourairports,Fasa,Asia/Tehran,boundaries
 FBA,SWOB,Fonte Boa Airport,Fonte Boa,Fonte Boa,BR,-2.5326,-66.0832,small_airport,no,BR-AM,BR-AM,BR-AM,ourairports,Fonte Boa,America/Manaus,boundaries
@@ -2301,13 +2301,13 @@ FFL,KFFL,Fairfield Municipal Airport,Fairfield,Fairfield,US,41.053,-91.9801,smal
 FFM,KFFM,Fergus Falls Municipal Airport - Einar Mickelson Field,Fergus Falls,Fergus Falls,US,46.2844,-96.1567,small_airport,no,US-MN,US-MN,US-MN,ourairports,Fergus Falls Municipal - Einar Mickelson Field,America/Chicago,boundaries
 FFO,KFFO,Wright-Patterson Air Force Base,Dayton,Dayton,US,39.8261,-84.0483,medium_airport,no,US-OH,US-OH,US-OH,ourairports,Dayton Wright-Patterson Air Force Base,America/New_York,boundaries
 FFT,KFFT,Capital City Airport,Frankfort,Frankfort,US,38.1817,-84.9068,small_airport,no,US-KY,US-KY,US-KY,ourairports,Frankfort Capital City,America/New_York,boundaries
-FFU,SCFT,Futaleufú Airport,Futaleufu,Futaleufu,CL,-43.1892,-71.8511,small_airport,no,CL-LL,CL-LL,CL-LL,ourairports,Futaleufú,America/Santiago,boundaries
+FFU,SCFT,Futaleufú Airport,Futaleufu,Futaleufu,CL,-43.1889,-71.8508,small_airport,no,CL-LL,CL-LL,CL-LL,ourairports,Futaleufú,America/Santiago,boundaries
 FGD,GQPF,Fderik Airport,Fderik,Fderik,MR,22.6736,-12.7293,small_airport,no,MR-11,MR-11,MR-11,ourairports,Fderik,Africa/Nouakchott,boundaries
 FGI,NSFI,Fagali'i Airport,Apia,Apia,WS,-13.8492,-171.7399,small_airport,no,WS-TU,WS-TU,WS-TU,ourairports,Apia Fagali'i,Pacific/Apia,boundaries
 FGL,,Fox Heliport,Fox,Fox,NZ,-43.4631,170.0,heliport,no,NZ-WTC,NZ-WTC,NZ-WTC,ourairports,Fox Heliport,Pacific/Auckland,boundaries
 FGU,NTGB,Fangatau Airport,Fangatau,Fangatau,PF,-15.82,-140.8881,medium_airport,yes,,,,,Fangatau,Pacific/Tahiti,boundaries
 FHU,KFHU,Sierra Vista Municipal Airport / Libby Army Air Field,Fort Huachuca,Fort Huachuca / Sierra Vista,US,31.5874,-110.3482,medium_airport,no,US-AZ,US-AZ,US-AZ,ourairports,Fort Huachuca Sierra Vista Municipal / Libby Army Air Field,America/Phoenix,boundaries
-FHZ,NTKH,Fakahina Airport,Fakahina,Fakahina,PF,-15.9923,-140.1642,small_airport,yes,,,,,Fakahina,Pacific/Tahiti,boundaries
+FHZ,NTKH,Fakahina Airport,Fakahina,Fakahina,PF,-15.9921,-140.1648,small_airport,yes,,,,,Fakahina,Pacific/Tahiti,boundaries
 FID,,Elizabeth Field,Fishers Island,Fishers Island,US,41.2521,-72.0322,small_airport,no,US-NY,US-NY,US-NY,ourairports,Fishers Island Elizabeth Field,America/New_York,boundaries
 FIE,EGEF,Fair Isle Airport,Fair Isle,Fair Isle,GB,59.5347,-1.6285,small_airport,yes,GB-ZET,GB-SCT,GB-ZET GB-SCT,boundaries,Fair Isle,Europe/London,boundaries
 FIG,GUFA,Fria Airport,Fira,Fria,GN,10.3506,-13.5692,small_airport,no,GN-FR,GN-B,GN-FR GN-B,boundaries,Fira Fria,Africa/Conakry,boundaries
@@ -2402,7 +2402,7 @@ FRO,ENFL,Florø Airport,Floro,Florø,NO,61.5836,5.0247,medium_airport,yes,NO-46,
 FRQ,,Feramin Airport,Feramin,Feramin,PG,-5.208,141.6988,small_airport,no,PG-SAN,PG-SAN,PG-SAN,ourairports,Feramin,Pacific/Port_Moresby,boundaries
 FRR,KFRR,Front Royal Warren County Airport,Front Royal,Front Royal,US,38.9175,-78.2535,small_airport,no,US-VA,US-VA,US-VA,ourairports,Front Royal Warren County,America/New_York,boundaries
 FRS,MGMM,Mundo Maya International Airport,Flores,San Benito,GT,16.9137,-89.8661,medium_airport,yes,,,,,Flores Mundo Maya,America/Guatemala,boundaries
-FRT,,El Avellano Airport,Frutillar,Frutillar,CL,-41.0517,-73.3511,small_airport,no,CL-LL,CL-LL,CL-LL,ourairports,Frutillar El Avellano,America/Santiago,boundaries
+FRT,SCEV,El Avellano Airport,Frutillar,Frutillar,CL,-41.0517,-73.3511,small_airport,no,CL-LL,CL-LL,CL-LL,ourairports,Frutillar El Avellano,America/Santiago,boundaries
 FRW,FBPM,Phillip Gaonwe Matante International Airport,Francistown,Francistown,BW,-21.1592,27.4688,large_airport,yes,BW-FR,BW-FR,BW-FR,ourairports,Francistown Phillip Gaonwe Matante,Africa/Gaborone,boundaries
 FRY,KIZG,Eastern Slopes Regional Airport,Fryeburg,Fryeburg,US,43.9911,-70.9479,small_airport,no,US-ME,US-ME,US-ME,ourairports,Fryeburg Eastern Slopes Regional,America/New_York,boundaries
 FRZ,ETHF,Fritzlar Army Airfield,Fritzlar,Fritzlar,DE,51.1146,9.286,medium_airport,no,DE-HE,DE-HE,DE-HE,ourairports,Fritzlar Army Airfield,Europe/Berlin,boundaries
@@ -2895,7 +2895,7 @@ HEN,,Hernesaari Heliport,Helsinki,Helsinki,FI,60.1478,24.9244,heliport,no,FI-18,
 HEO,,Haelogo Airport,Haelogo,Haelogo,PG,-9.1366,147.5984,small_airport,no,PG-CPM,PG-CPM,PG-CPM,ourairports,Haelogo,Pacific/Port_Moresby,boundaries
 HER,LGIR,Heraklion International Nikos Kazantzakis Airport,Heraklion,Heraklion,GR,35.3397,25.1803,large_airport,yes,GR-M,GR-M,GR-M,ourairports,Heraklion Nikos Kazantzakis,Europe/Athens,boundaries
 HES,KHRI,Hermiston Municipal Airport,Hermiston,Hermiston,US,45.8282,-119.259,small_airport,no,US-OR,US-OR,US-OR,ourairports,Hermiston Municipal,America/Los_Angeles,boundaries
-HET,ZBHH,Hohhot Baita International Airport,Hohhot,Hohhot,CN,40.8497,111.8246,large_airport,yes,CN-NM,CN-NM,CN-NM,boundaries,Hohhot Baita,Asia/Shanghai,boundaries
+HET,ZBHH,Hohhot Shengle International Airport,Hohhot,Hohhot,CN,40.4797,111.5731,large_airport,yes,CN-NM,CN-NM,CN-NM,boundaries,Hohhot Shengle,Asia/Shanghai,boundaries
 HEW,,Dongyang Hengdian General Airport,Jinhua,Jinhua,CN,29.1226,120.2429,small_airport,no,CN-ZJ,CN-ZJ,CN-ZJ,boundaries,Jinhua Dongyang Hengdian General,Asia/Shanghai,boundaries
 HEY,,Hanchey Army (Fort Rucker) Heliport,Fort Rucker Ozark,Fort Rucker Ozark,US,31.346,-85.6543,heliport,no,US-AL,US-AL,US-AL,ourairports,Fort Rucker Ozark Hanchey Army (Fort Rucker) Heliport,America/Chicago,boundaries
 HEZ,KHEZ,Natchez–Adams County Airport / Hardy-Anders Field,Natchez,Natchez,US,31.6148,-91.2973,small_airport,no,US-MS,US-MS,US-MS,ourairports,Natchez–Adams County / Hardy-Anders Field,America/Chicago,boundaries
@@ -3002,7 +3002,7 @@ HNL,PHNL,Daniel K. Inouye International Airport,Honolulu,"Honolulu, Oahu",US,21.
 HNM,PHHN,Hana Airport,Hana,Hana,US,20.7956,-156.014,medium_airport,yes,US-HI,US-HI,US-HI,ourairports,Hana,Pacific/Honolulu,boundaries
 HNN,AYHH,Honinabi Airport,Honinabi,Honinabi,PG,-6.2457,142.1771,small_airport,no,PG-WPD,PG-WPD,PG-WPD,ourairports,Honinabi,Pacific/Port_Moresby,boundaries
 HNS,PAHN,Haines Airport,Haines,Haines,US,59.2439,-135.5239,medium_airport,yes,US-AK,US-AK,US-AK,ourairports,Haines,America/Juneau,boundaries
-HNY,ZGHY,Hengyang Nanyue Airport,Hengyang,Hengyang,CN,26.7221,112.618,small_airport,yes,CN-HN,CN-HN,CN-HN,boundaries,Hengyang Nanyue,Asia/Shanghai,boundaries
+HNY,ZGHY,Hengyang Nanyue Airport,Hengyang,Hengyang,CN,26.7221,112.618,medium_airport,yes,CN-HN,CN-HN,CN-HN,boundaries,Hengyang Nanyue,Asia/Shanghai,boundaries
 HOA,HKHO,Hola Airport,Hola,Hola,KE,-1.5213,40.0036,small_airport,no,KE-04,KE-04,KE-04,ourairports,Hola,Africa/Nairobi,boundaries
 HOB,KHOB,Lea County Regional Airport,Hobbs,Hobbs,US,32.6875,-103.217,medium_airport,yes,US-NM,US-NM,US-NM,ourairports,Hobbs Lea County Regional,America/Denver,boundaries
 HOC,AYOK,Komako Airport,Komako,Komako,PG,-7.3984,145.8827,small_airport,no,PG-GPK,PG-GPK,PG-GPK,ourairports,Komako,Pacific/Port_Moresby,boundaries
@@ -3285,7 +3285,7 @@ INJ,YINJ,Injune Airport,Injune,Injune,AU,-25.851,148.5497,small_airport,no,AU-QL
 INK,KINK,Winkler County Airport,Wink,Wink,US,31.7796,-103.201,medium_airport,no,US-TX,US-TX,US-TX,ourairports,Winkler County,America/Chicago,boundaries
 INL,KINL,Falls International Airport,International Falls,International Falls,US,48.5662,-93.4031,medium_airport,yes,US-MN,US-MN,US-MN,ourairports,International Falls Falls,America/Chicago,boundaries
 INM,YINN,Innamincka Airport,,,AU,-27.6976,140.7395,small_airport,no,AU-SA,AU-SA,AU-SA,ourairports,Innamincka,Australia/Adelaide,boundaries
-INN,LOWI,Innsbruck Airport,Innsbruck,Innsbruck,AT,47.2602,11.344,large_airport,yes,AT-7,AT-7,AT-7,ourairports,Innsbruck,Europe/Vienna,boundaries
+INN,LOWI,Innsbruck Airport,Innsbruck,Innsbruck,AT,47.2603,11.3439,large_airport,yes,AT-7,AT-7,AT-7,ourairports,Innsbruck,Europe/Vienna,boundaries
 INO,FZBA,Inongo Airport,Inongo,Inongo,CD,-1.9472,18.2858,small_airport,yes,CD-MN,CD-MN,CD-MN,ourairports,Inongo,Africa/Kinshasa,boundaries
 INQ,EIIR,Inisheer Aerodrome,Inisheer,Inis Oírr,IE,53.0647,-9.5109,small_airport,yes,IE-G,IE-C,IE-G IE-C,ourairports,Inisheer Aerodrome,Europe/Dublin,boundaries
 INS,KINS,Creech Air Force Base,Indian Springs,Indian Springs,US,36.5872,-115.673,small_airport,no,US-NV,US-NV,US-NV,ourairports,Indian Springs Creech Air Force Base,America/Los_Angeles,boundaries
@@ -3869,7 +3869,7 @@ KLP,WAGF,Seruyan Kuala Pembuang Airport,Seruyan,Seruyan,ID,-3.3761,112.5365,smal
 KLR,ESMQ,Kalmar Airport,Kalkmar,Kalmar,SE,56.6855,16.2876,medium_airport,yes,SE-H,SE-H,SE-H,ourairports,Kalkmar Kalmar,Europe/Stockholm,boundaries
 KLS,KKLS,Southwest Washington Regional Airport,Kelso,Kelso,US,46.118,-122.898,medium_airport,no,US-WA,US-WA,US-WA,ourairports,Kelso Southwest Washington Regional,America/Los_Angeles,boundaries
 KLU,LOWK,Klagenfurt Airport,Klagenfurt,Klagenfurt am Wörthersee,AT,46.6425,14.3377,large_airport,yes,AT-2,AT-2,AT-2,ourairports,Klagenfurt,Europe/Vienna,boundaries
-KLV,LKKV,Karlovy Vary Airport,Karlovy Vary,Karlovy Vary,CZ,50.203,12.915,large_airport,yes,,,,,Karlovy Vary,Europe/Prague,boundaries
+KLV,LKKV,Karlovy Vary Airport,Karlovy Vary,Karlovy Vary,CZ,50.203,12.915,medium_airport,yes,,,,,Karlovy Vary,Europe/Prague,boundaries
 KLW,PAKW,Klawock Airport,Klawock,Klawock,US,55.5792,-133.076,medium_airport,yes,US-AK,US-AK,US-AK,ourairports,Klawock,America/Sitka,boundaries
 KLX,LGKL,Kalamata Airport,Kalamata,Kalamata,GR,37.0683,22.0255,medium_airport,yes,GR-J,GR-J,GR-J,ourairports,Kalamata,Europe/Athens,boundaries
 KLY,FZOD,Kinkungwa Airport,Kalima,Kalima,CD,-2.578,26.734,small_airport,no,CD-MA,CD-MA,CD-MA,ourairports,Kalima Kinkungwa,Africa/Lubumbashi,boundaries
@@ -5107,7 +5107,7 @@ MVP,SKMU,Fabio Alberto Leon Bentley Airport,Mitu,Mitú,CO,1.2537,-70.2339,medium
 MVQ,UMOO,Mogilev Airport,Mogilev,Mogilev,BY,53.9549,30.0951,medium_airport,yes,BY-MA,BY-MA,BY-MA,ourairports,Mogilev,Europe/Minsk,boundaries
 MVR,FKKL,Salak Airport,Maroua,Maroua,CM,10.4514,14.2574,medium_airport,yes,CM-EN,CM-EN,CM-EN,ourairports,Maroua Salak,Africa/Douala,boundaries
 MVS,SNMU,Mucuri Airport,Mucuri,Mucuri,BR,-18.0489,-39.8643,small_airport,no,BR-BA,BR-BA,BR-BA,ourairports,Mucuri,America/Bahia,boundaries
-MVT,NTGV,Mataiva Airport,Mataiva,,PF,-14.8681,-148.717,medium_airport,yes,,,,,Mataiva,Pacific/Tahiti,boundaries
+MVT,NTGV,Mataiva Airport,Mataiva,,PF,-14.8727,-148.714,medium_airport,yes,,,,,Mataiva,Pacific/Tahiti,boundaries
 MVU,YMGV,Musgrave Airport,Musgrave,Musgrave,AU,-14.7757,143.5047,small_airport,no,AU-QLD,AU-QLD,AU-QLD,ourairports,Musgrave,Australia/Brisbane,boundaries
 MVV,LFHM,Megève Altiport,Verdun,Megève,FR,45.823,6.6494,small_airport,no,FR-74,FR-ARA,FR-74 FR-ARA,boundaries,Verdun Megève Altiport,Europe/Paris,boundaries
 MVW,KBVS,Skagit Regional Airport,Skagit,Burlington,US,48.4709,-122.421,small_airport,no,US-WA,US-WA,US-WA,ourairports,Skagit Regional,America/Los_Angeles,boundaries
@@ -5432,7 +5432,7 @@ NQN,SAZN,Presidente Perón International Airport,Neuquen,Neuquén,AR,-38.949,-68
 NQT,EGBN,Nottingham City Airport,Nottingham,"Nottingham, Nottinghamshire",GB,52.92,-1.0792,medium_airport,no,GB-NTT,GB-ENG,GB-NTT GB-ENG,boundaries,Nottingham City,Europe/London,boundaries
 NQU,SKNQ,Reyes Murillo Airport,Nuquí,Nuquí,CO,5.7103,-77.2619,small_airport,yes,CO-CHO,CO-CHO,CO-CHO,ourairports,Nuquí Reyes Murillo,America/Bogota,boundaries
 NQX,KNQX,Naval Air Station Key West/Boca Chica Field,Key West,Key West,US,24.5758,-81.6889,medium_airport,no,US-FL,US-FL,US-FL,ourairports,Naval Air Station Key West/Boca Chica Field,America/New_York,boundaries
-NQY,EGHQ,Cornwall Airport Newquay,Newquai,Newquay,GB,50.4406,-4.9954,medium_airport,yes,GB-CON,GB-ENG,GB-CON GB-ENG,boundaries,Newquai Cornwall Newquay,Europe/London,boundaries
+NQY,EGHQ,Cornwall Airport Newquay,Newquai,"Newquay, Cornwall",GB,50.4406,-4.9954,medium_airport,yes,GB-CON,GB-ENG,GB-CON GB-ENG,boundaries,Newquai Cornwall Newquay,Europe/London,boundaries
 NQZ,UACC,Nursultan Nazarbayev International Airport,Astana,Astana,KZ,51.027,71.4671,large_airport,yes,,,,,Astana Nursultan Nazarbayev,Asia/Almaty,boundaries
 NRA,YNAR,Narrandera Airport,Narrandera,Narrandera,AU,-34.7022,146.512,medium_airport,yes,AU-NSW,AU-NSW,AU-NSW,ourairports,Narrandera,Australia/Sydney,boundaries
 NRB,KNRB,Naval Station Mayport / Admiral David L McDonald Field,Mayport,Jacksonville,US,30.3911,-81.4247,medium_airport,no,US-FL,US-FL,US-FL,ourairports,Naval Station Mayport / Admiral David L McDonald Field,America/New_York,boundaries
@@ -5706,7 +5706,7 @@ ONU,NFOL,Ono-i-Lau Airport,Ono-i-Lau,Ono-i-Lau,FJ,-20.6589,-178.7411,small_airpo
 ONX,MPEJ,Enrique Adolfo Jimenez Airport,Colón,Colón,PA,9.3566,-79.8674,medium_airport,yes,PA-3,PA-3,PA-3,ourairports,Colón Enrique Adolfo Jimenez,America/Panama,boundaries
 ONY,KONY,Olney Municipal Airport,Olney,Olney,US,33.3509,-98.8192,small_airport,no,US-TX,US-TX,US-TX,ourairports,Olney Municipal,America/Chicago,boundaries
 OOA,KOOA,Oskaloosa Municipal Airport,Cedar,Cedar,US,41.2262,-92.4939,small_airport,no,US-IA,US-IA,US-IA,ourairports,Cedar Oskaloosa Municipal,America/Chicago,boundaries
-OOD,,Koodaideri Mine Airport,Koodaideri Mine,Koodaideri Mine,AU,-22.5043,119.0768,small_airport,no,AU-WA,AU-WA,AU-WA,ourairports,Koodaideri Mine,Australia/Perth,boundaries
+OOD,YKDD,Gudai Darri Mine Airport,Gudai Darri Mine,Gudai Darri Mine,AU,-22.5043,119.0768,small_airport,yes,AU-WA,AU-WA,AU-WA,ourairports,Gudai Darri Mine,Australia/Perth,boundaries
 OOK,PAOO,Toksook Bay Airport,Toksook Bay,Toksook Bay,US,60.5414,-165.087,small_airport,yes,US-AK,US-AK,US-AK,ourairports,Toksook Bay,America/Nome,boundaries
 OOL,YBCG,Gold Coast Airport,Coolangatta,Gold Coast,AU,-28.166,153.5066,large_airport,yes,AU-QLD,AU-QLD,AU-QLD,ourairports,Coolangatta Gold Coast,Australia/Brisbane,override
 OOM,YCOM,Cooma Snowy Mountains Airport,Cooma,Cooma,AU,-36.3004,148.9724,medium_airport,yes,AU-NSW,AU-NSW,AU-NSW,ourairports,Cooma Snowy Mountains,Australia/Sydney,boundaries
@@ -6235,7 +6235,7 @@ PUL,,Port of Poulsbo Marina Moorage Seaplane Base,Poulsbo,Poulsbo,US,47.734,-122
 PUN,FZOP,Punia Airport,Punia,Punia,CD,-1.3907,26.3481,small_airport,no,CD-MA,CD-MA,CD-MA,ourairports,Punia,Africa/Lubumbashi,boundaries
 PUP,DFCP,Po Airport,Po,Po,BF,11.1791,-1.1485,small_airport,no,BF-NAO,BF-07,BF-NAO BF-07,ourairports,Po,Africa/Ouagadougou,boundaries
 PUQ,SCCI,President Carlos Ibáñez International Airport,Punta Arenas,Punta Arenas,CL,-53.0026,-70.8546,large_airport,yes,CL-MA,CL-MA,CL-MA,ourairports,Punta Arenas President Carlos Ibáñez,America/Punta_Arenas,boundaries
-PUR,SLPR,Puerto Rico Airport,Puerto Rico/Manuripi,Puerto Rico/Manuripi,BO,-11.1077,-67.5512,small_airport,yes,BO-N,BO-N,BO-N,ourairports,Puerto Rico/Manuripi Puerto Rico,America/La_Paz,boundaries
+PUR,SLPR,Parai(Puerto Rico) Airport,"Parai, Santa Cruz","Parai, Santa Cruz",BO,-17.6906,-63.199,small_airport,no,BO-S,BO-S,BO-S,boundaries,"Parai, Santa Cruz Parai(Puerto Rico)",America/La_Paz,boundaries
 PUS,RKPK,Gimhae International Airport,Busan,Busan,KR,35.1795,128.938,large_airport,yes,KR-26,KR-26,KR-26,ourairports,Busan Gimhae,Asia/Seoul,boundaries
 PUT,VOPN,Sri Sathya Sai Airport,Puttaparthi,Puttaparthi,IN,14.1493,77.7911,medium_airport,no,IN-AP,IN-AP,IN-AP,ourairports,Puttaparthi Sri Sathya Sai,Asia/Kolkata,boundaries
 PUU,SKAS,Tres De Mayo Airport,Puerto Asis,Puerto Asís,CO,0.5052,-76.5008,medium_airport,yes,CO-PUT,CO-PUT,CO-PUT,ourairports,Puerto Asis Tres De Mayo,America/Bogota,boundaries
@@ -6647,7 +6647,7 @@ RUL,VRQM,Maavaarulaa Airport,Maavaarulu,Maavaarulu,MV,0.3381,73.5129,small_airpo
 RUM,VNRT,Rumjatar Airport,Rumjatar,Rumjatar,NP,27.3035,86.5504,small_airport,no,NP-P1,NP-P1,NP-P1,ourairports,Rumjatar,Asia/Kathmandu,boundaries
 RUN,FMEE,Roland Garros Airport,St.-denis,Sainte-Marie,RE,-20.8901,55.5189,large_airport,yes,,,,,St.-denis Roland Garros,Indian/Reunion,boundaries
 RUP,VERU,Rupsi Airport,Rupsi,Rupsi,IN,26.1419,89.9079,small_airport,no,IN-AS,IN-AS,IN-AS,ourairports,Rupsi,Asia/Kolkata,boundaries
-RUR,NTAR,Rurutu Airport,Rurutu,,PF,-22.4341,-151.361,medium_airport,yes,,,,,Rurutu,Pacific/Tahiti,boundaries
+RUR,NTAR,Rurutu Airport,Rurutu,,PF,-22.4336,-151.3607,medium_airport,yes,,,,,Rurutu,Pacific/Tahiti,boundaries
 RUS,AGGU,Marau Airport,Marau,Marau,SB,-9.8617,160.825,small_airport,yes,SB-GU,SB-GU,SB-GU,ourairports,Marau,Pacific/Guadalcanal,boundaries
 RUT,KRUT,Rutland - Southern Vermont Regional Airport,Rutland,Rutland,US,43.5294,-72.9496,medium_airport,yes,US-VT,US-VT,US-VT,ourairports,Rutland - Southern Vermont Regional,America/New_York,boundaries
 RUU,,Ruti Airport,Kawbenaberi,Kawbenaberi,PG,-5.3344,144.2567,small_airport,no,PG-WHM,PG-WHM,PG-WHM,ourairports,Kawbenaberi Ruti,Pacific/Port_Moresby,boundaries
@@ -6743,7 +6743,7 @@ SCG,YSPK,Spring Creek Airport,,,AU,-18.6377,144.5457,small_airport,no,AU-QLD,AU-
 SCH,KSCH,Schenectady County Airport,Scotia NY,Schenectady,US,42.8525,-73.9289,medium_airport,no,US-NY,US-NY,US-NY,ourairports,Scotia NY Schenectady County,America/New_York,boundaries
 SCI,SVPM,Paramillo Airport,San Cristobal,San Cristóbal,VE,7.8014,-72.2028,medium_airport,no,VE-S,VE-S,VE-S,ourairports,San Cristobal Paramillo,America/Caracas,boundaries
 SCK,KSCK,Stockton Metropolitan Airport,Stockton,Stockton,US,37.8933,-121.2381,medium_airport,yes,US-CA,US-CA,US-CA,ourairports,Stockton Metropolitan,America/Los_Angeles,boundaries
-SCL,SCEL,Comodoro Arturo Merino Benítez International Airport,Santiago,Santiago,CL,-33.393,-70.7858,large_airport,yes,CL-RM,CL-RM,CL-RM,ourairports,Santiago,America/Santiago,boundaries
+SCL,SCEL,Comodoro Arturo Merino Benítez International Airport,Santiago,Santiago,CL,-33.3903,-70.7947,large_airport,yes,CL-RM,CL-RM,CL-RM,ourairports,Santiago,America/Santiago,boundaries
 SCM,PACM,Scammon Bay Airport,Scammon Bay,Scammon Bay,US,61.8447,-165.5752,small_airport,yes,US-AK,US-AK,US-AK,ourairports,Scammon Bay,America/Nome,boundaries
 SCN,EDDR,Saarbrücken Airport,Saarbruecken,Saarbrücken,DE,49.2145,7.1097,medium_airport,yes,DE-SL,DE-SL,DE-SL,ourairports,Saarbruecken Saarbrücken,Europe/Berlin,boundaries
 SCO,UATE,Aktau International Airport,Aktau,Aktau,KZ,43.8601,51.0909,large_airport,yes,,,,,Aktau,Asia/Aqtau,boundaries
@@ -6970,7 +6970,7 @@ SMH,AYSP,Sapmanga Airport,Sapmanga,Sapmanga,PG,-6.0753,146.8111,small_airport,no
 SMI,LGSM,Samos Airport,Samos,Samos Island,GR,37.69,26.9117,medium_airport,yes,GR-K,GR-K,GR-K,ourairports,Samos,Europe/Athens,boundaries
 SMJ,AYXI,Sim Airport,Sim,Sim,PG,-7.75,146.9273,small_airport,no,PG-MPL,PG-MPL,PG-MPL,ourairports,Sim,Pacific/Port_Moresby,boundaries
 SMK,PAMK,St Michael Airport,St. Michael,St Michael,US,63.4901,-162.11,small_airport,yes,US-AK,US-AK,US-AK,ourairports,St. Michael St Michael,America/Nome,boundaries
-SML,MYLS,Stella Maris Airport,Stella Maris,Stella Maris,BS,23.5823,-75.2686,medium_airport,yes,BS-LI,BS-LI,BS-LI,ourairports,Stella Maris,America/Nassau,boundaries
+SML,MYLS,Stella Maris Airport,Stella Maris,Stella Maris,BS,23.583,-75.2689,medium_airport,yes,BS-LI,BS-LI,BS-LI,ourairports,Stella Maris,America/Nassau,boundaries
 SMM,WBKA,Semporna Airport,Semporna,Semporna,MY,4.4546,118.595,small_airport,no,MY-12,MY-12,MY-12,ourairports,Semporna,Asia/Kuching,boundaries
 SMN,KSMN,Lemhi County Airport,Salmon,Salmon,US,45.1222,-113.882,medium_airport,yes,US-ID,US-ID,US-ID,ourairports,Salmon Lemhi County,America/Boise,boundaries
 SMO,KSMO,Santa Monica Municipal Airport,Santa Monica,Santa Monica,US,34.0158,-118.451,medium_airport,no,US-CA,US-CA,US-CA,ourairports,Santa Monica Municipal,America/Los_Angeles,boundaries
@@ -7147,7 +7147,7 @@ STP,KSTP,Saint Paul Downtown Holman Field,St. Paul,Saint Paul,US,44.9348,-93.06,
 STQ,KOYM,St Marys Municipal Airport,St Marys,St Marys,US,41.4125,-78.5026,small_airport,no,US-PA,US-PA,US-PA,ourairports,St Marys Municipal,America/New_York,boundaries
 STR,EDDS,Stuttgart Airport,Stuttgart,Stuttgart,DE,48.6899,9.222,large_airport,yes,DE-BW,DE-BW,DE-BW,ourairports,Stuttgart,Europe/Berlin,boundaries
 STS,KSTS,Charles M. Schulz Sonoma County Airport,Santa Rosa,Santa Rosa,US,38.509,-122.813,medium_airport,yes,US-CA,US-CA,US-CA,ourairports,Santa Rosa Charles M. Schulz Sonoma County,America/Los_Angeles,boundaries
-STT,TIST,Cyril E. King Airport,St. Thomas,Charlotte Amalie,VI,18.3371,-64.9773,large_airport,yes,,,,,St. Thomas Cyril E. King,America/St_Thomas,boundaries
+STT,TIST,Cyril E. King Airport,St. Thomas,Charlotte Amalie,VI,18.3372,-64.9733,large_airport,yes,,,,,St. Thomas Cyril E. King,America/St_Thomas,boundaries
 STU,,Santa Cruz Airport,Santa Cruz,Santa Cruz,BZ,18.2721,-88.4563,small_airport,no,BZ-CZL,BZ-CZL,BZ-CZL,ourairports,Santa Cruz,America/Belize,boundaries
 STV,VASU,Surat International Airport,Surat,Surat,IN,21.1155,72.7433,large_airport,yes,IN-GJ,IN-GJ,IN-GJ,ourairports,Surat,Asia/Kolkata,boundaries
 STW,URMT,Stavropol Shpakovskoye Airport,Stavropol,Stavropol,RU,45.1092,42.1128,medium_airport,yes,RU-STA,RU-STA,RU-STA,ourairports,Stavropol Shpakovskoye,Europe/Moscow,boundaries
@@ -7792,7 +7792,7 @@ UAI,WPDB,"Commander in Chief of FALINTIL, Kay Rala Xanana Gusmão, International
 UAK,BGBW,Narsarsuaq Airport,Narssarssuaq,Narsarsuaq,GL,61.1596,-45.4247,heliport,yes,GL-KU,GL-KU,GL-KU,ourairports,Narssarssuaq Narsarsuaq,America/Nuuk,boundaries
 UAL,FNUA,Luau Airport,Luau,Luau,AO,-10.7158,22.2311,small_airport,no,AO-MOX,AO-MOX,AO-MOX,ourairports,Luau,Africa/Luanda,boundaries
 UAM,PGUA,Andersen Air Force Base,Andersen,Yigo,GU,13.584,144.93,medium_airport,no,,,,,Andersen Air Force Base,Pacific/Guam,boundaries
-UAP,NTMP,Ua Pou Airport,Ua Pou,Ua Pou,PF,-9.3517,-140.078,small_airport,yes,,,,,Ua Pou,Pacific/Marquesas,boundaries
+UAP,NTMP,Ua Pou Airport,Ua Pou,Ua Pou,PF,-9.3472,-140.0799,small_airport,yes,,,,,Ua Pou,Pacific/Marquesas,boundaries
 UAQ,SANU,Domingo Faustino Sarmiento Airport,San Juan,San Juan,AR,-31.5715,-68.4182,medium_airport,yes,AR-J,AR-J,AR-J,ourairports,San Juan Domingo Faustino Sarmiento,America/Argentina/San_Juan,boundaries
 UAR,GMFB,Bouarfa Airport,Bouarfa,Bouarfa,MA,32.5143,-1.9831,medium_airport,yes,MA-02,MA-02,MA-02,ourairports,Bouarfa,Africa/Casablanca,boundaries
 UAS,HKSB,Samburu Airport,Samburu South,Isiolo West,KE,0.5341,37.532,small_airport,no,KE-11,KE-11,KE-11,ourairports,Samburu South Samburu,Africa/Nairobi,boundaries
@@ -8449,7 +8449,7 @@ XMA,,Maramag Airport,Maramag,Maramag,PH,7.7538,125.0333,small_airport,no,PH-BUK,
 XMC,YMCO,Mallacoota Airport,Mallacoota,,AU,-37.5983,149.72,small_airport,no,AU-VIC,AU-VIC,AU-VIC,ourairports,Mallacoota,Australia/Melbourne,boundaries
 XMD,KMDS,Madison Municipal Airport,Madison,Madison,US,44.016,-97.0859,small_airport,no,US-SD,US-SD,US-SD,ourairports,Madison Municipal,America/Chicago,boundaries
 XMG,VNMN,Mahendranagar Airport,Mahendranagar,Mahendranagar,NP,28.9632,80.1479,small_airport,no,NP-P7,NP-P7,NP-P7,ourairports,Mahendranagar,Asia/Kathmandu,boundaries
-XMH,NTGI,Manihi Airport,Manihi,,PF,-14.4368,-146.07,medium_airport,yes,,,,,Manihi,Pacific/Tahiti,boundaries
+XMH,NTGI,Manihi Airport,Manihi,,PF,-14.4354,-146.0684,medium_airport,yes,,,,,Manihi,Pacific/Tahiti,boundaries
 XMI,HTMI,Masasi Airport,Masasi,Masasi,TZ,-10.733,38.767,small_airport,no,TZ-17,TZ-17,TZ-17,ourairports,Masasi,Africa/Dar_es_Salaam,boundaries
 XML,YMIN,Minlaton Airport,,,AU,-34.7438,137.5291,small_airport,no,AU-SA,AU-SA,AU-SA,ourairports,Minlaton,Australia/Adelaide,boundaries
 XMN,ZSAM,Xiamen Gaoqi International Airport,Xiamen,Xiamen,CN,24.5439,118.1275,large_airport,yes,CN-FJ,CN-FJ,CN-FJ,boundaries,Xiamen Gaoqi,Asia/Shanghai,boundaries
@@ -8553,6 +8553,7 @@ YCS,CYCS,Chesterfield Inlet Airport,Chesterfield Inlet,Chesterfield Inlet,CA,63.
 YCT,CYCT,Coronation Airport,Coronation,Coronation,CA,52.075,-111.445,small_airport,no,CA-AB,CA-AB,CA-AB,ourairports,Coronation,America/Edmonton,boundaries
 YCU,ZBYC,Yuncheng Yanhu International Airport,Yuncheng,Yuncheng,CN,35.1178,111.034,large_airport,yes,CN-SX,CN-SX,CN-SX,boundaries,Yuncheng Yanhu,Asia/Shanghai,boundaries
 YCW,CYCW,Chilliwack Airport,Chilliwack,Chilliwack,CA,49.1532,-121.9393,small_airport,no,CA-BC,CA-BC,CA-BC,ourairports,Chilliwack,America/Vancouver,boundaries
+YCX,,CFB Gagetown Heliport,Oromocto,Oromocto,CA,45.8378,-66.4367,heliport,no,CA-NB,CA-NB,CA-NB,ourairports,Oromocto CFB Gagetown Heliport,America/Moncton,boundaries
 YCY,CYCY,Clyde River Airport,Clyde River,Clyde River,CA,70.4861,-68.5167,small_airport,yes,CA-NU,CA-NU,CA-NU,ourairports,Clyde River,America/Iqaluit,boundaries
 YCZ,CYCZ,Fairmont Hot Springs Airport,Fairmont Hot Springs,Fairmont Hot Springs,CA,50.3311,-115.8737,small_airport,no,CA-BC,CA-BC,CA-BC,ourairports,Fairmont Hot Springs,America/Edmonton,boundaries
 YDA,CYDA,Dawson City Airport,Dawson,Dawson City,CA,64.0431,-139.128,medium_airport,yes,CA-YT,CA-YT,CA-YT,ourairports,Dawson City,America/Dawson,boundaries
@@ -8903,7 +8904,7 @@ YYB,CYYB,North Bay Jack Garland Airport,North Bay,North Bay,CA,46.3636,-79.4228,
 YYC,CYYC,Calgary International Airport,Calgary,Calgary,CA,51.1188,-114.0099,large_airport,yes,CA-AB,CA-AB,CA-AB,ourairports,Calgary,America/Edmonton,boundaries
 YYD,CYYD,Smithers Airport,Smithers,Smithers,CA,54.8247,-127.183,medium_airport,yes,CA-BC,CA-BC,CA-BC,ourairports,Smithers,America/Vancouver,boundaries
 YYE,CYYE,Fort Nelson Airport,Fort Nelson,Fort Nelson,CA,58.8364,-122.597,medium_airport,yes,CA-BC,CA-BC,CA-BC,ourairports,Fort Nelson,America/Fort_Nelson,boundaries
-YYF,CYYF,Penticton Airport,Penticton,Penticton,CA,49.4631,-119.602,medium_airport,yes,CA-BC,CA-BC,CA-BC,ourairports,Penticton,America/Vancouver,boundaries
+YYF,CYYF,Penticton Regional Airport,Penticton,Penticton,CA,49.4631,-119.602,medium_airport,yes,CA-BC,CA-BC,CA-BC,ourairports,Penticton Regional,America/Vancouver,boundaries
 YYG,CYYG,Charlottetown Airport,Charlottetown,Charlottetown,CA,46.2889,-63.1252,medium_airport,yes,CA-PE,CA-PE,CA-PE,ourairports,Charlottetown,America/Halifax,boundaries
 YYH,CYYH,Taloyoak Airport,Spence Bay,Taloyoak,CA,69.5467,-93.5767,small_airport,yes,CA-NU,CA-NU,CA-NU,ourairports,Spence Bay Taloyoak,America/Cambridge_Bay,boundaries
 YYJ,CYYJ,Victoria International Airport,Victoria,Victoria,CA,48.6472,-123.4278,large_airport,yes,CA-BC,CA-BC,CA-BC,ourairports,Victoria,America/Vancouver,boundaries
@@ -9048,6 +9049,7 @@ ZXT,UBTT,Zabrat Airport,Baku,Zabrat,AZ,40.4949,49.9771,medium_airport,no,AZ-BA,A
 ZYI,ZUZY,Zunyi Xinzhou Airport,Zunyi,Zunyi,CN,27.8107,107.2472,medium_airport,yes,CN-GZ,CN-GZ,CN-GZ,boundaries,Zunyi Xinzhou,Asia/Shanghai,boundaries
 ZYL,VGSY,Osmany International Airport,Sylhet Osmani,Sylhet,BD,24.964,91.8647,large_airport,yes,BD-G,BD-G,BD-G,ourairports,Sylhet Osmani Osmany,Asia/Dhaka,boundaries
 ZZE,,Zangilan International Airport,Zangilan,Zangilan,AZ,39.1144,46.7439,small_airport,no,AZ-ZAN,AZ-ZAN,AZ-ZAN,ourairports,Zangilan,Asia/Baku,boundaries
+ZZH,ZSZF,Zaozhuang Yiyun Airport,Zaozhuang,Zaozhuang,CN,34.9074,117.408,small_airport,yes,CN-SD,CN-SD,CN-SD,boundaries,Zaozhuang Yiyun,Asia/Shanghai,boundaries
 ZZO,UHSO,Zonalnoye Airport,Tymovskoye,Tymovskoye,RU,50.6699,142.7601,small_airport,no,RU-SAK,RU-SAK,RU-SAK,ourairports,Tymovskoye Zonalnoye,Asia/Sakhalin,boundaries
 ZZU,FWUU,Mzuzu Airport,Mzuzu,Mzuzu,MW,-11.4447,34.0118,medium_airport,no,MW-MZ,MW-N,MW-MZ MW-N,ourairports,Mzuzu,Africa/Blantyre,boundaries
 ZZV,KZZV,Zanesville Municipal Airport,Zanesville,Zanesville,US,39.9444,-81.8921,medium_airport,no,US-OH,US-OH,US-OH,ourairports,Zanesville Municipal,America/New_York,boundaries
